@@ -8,7 +8,7 @@ Users can interact with the view to search, initialize, update, and recommend a 
 
 **2. Business Logic**
 
-The business logic responds to the user input and use the business rules to performs the worflow and 
+The business logic responds to the user input and use the business rules to performs the workflow and 
 manages communication with the database.
 
 
