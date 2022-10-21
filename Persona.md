@@ -1,4 +1,4 @@
-**role: Developer **
+**Role: Developer **
 needs and motivations: 
 * Finding a convenient project to improve their skills (and to progress in their careers). 
 * Giving more visibility to their profile/skills. 
