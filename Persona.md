@@ -27,7 +27,7 @@ How does matchmydev respond to this need?
 * On matchmydev human resources will be able to initialize the profil of new developers of the company.
 
 
-**Role: Manager. **
+**Role: Manager**
 Needs and motivation:
 * searching for a specific developer to integrate into their teams
 * How does matchmydev respond to these needs ?
