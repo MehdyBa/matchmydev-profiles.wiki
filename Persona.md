@@ -19,7 +19,7 @@ How does matchmydev respond to these needs ?
 * As a developper, they can also apply to projects. The Profile service allows them to update their profile and highlight if they are available at the moment. 
 
 
-**role: Human resources** 
+**Role: Human resources** 
 needs and motivations:  
 * creating a profile for companies developers. 
 
