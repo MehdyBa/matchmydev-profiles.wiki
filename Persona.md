@@ -21,6 +21,7 @@ How does matchmydev respond to these needs ?
 
 **Role: Human resources** 
 needs and motivations:  
+* encouraging inner mobility.
 * creating a profile for companies developers. 
 
 How does matchmydev respond to this need?
