@@ -11,5 +11,5 @@ For our project we'll be using :
 
 ## Why bootstrap ?
 
-Bootstrap a CSS framework easy to use fast and fully responsive ! 
+Bootstrap a CSS framework easy to use, fast and fully responsive ! 
 
