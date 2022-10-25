@@ -9,7 +9,7 @@ Software development Scrum roles include the following:
 
 **Development team**: Members of the Scrum development team work together to create and test incremental releases of the final product. Developers must know Scrum and Agile development practices.
 
-![scrum_framework-f](https://user-images.githubusercontent.com/96023986/197795888-e45e77cf-305c-4626-b63d-11414bfbea36.png)
+![scrum-frameworkkk](https://user-images.githubusercontent.com/96023986/197806895-c15e9519-7e47-40c2-aae0-ce66eb04f5a6.jpg)
 
 # What is the Scrum process ? 
 
