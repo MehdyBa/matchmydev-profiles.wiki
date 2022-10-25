@@ -1,0 +1,1 @@
+Describing what a test is, and what is our strategy (user acceptance test UAT) based on acceptance criteria in user story.
