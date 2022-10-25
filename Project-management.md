@@ -36,3 +36,5 @@ Software development Scrum roles include the following:
 * Decreased time to market. Scrum aims to release products and their features in predictable increments using well-defined sprints. The entire product does not need to be done for features to be released. Sprints are designed to add shippable features at every increment. Complete products made up of those shipped features are known as complex products.
 
 * Higher return on investment (ROI). Scrum's combined benefits lead to a higher return on investment. Constant feedback leads to less costly mistakes late in the process and a better product with fewer defects. Decreased time to market and incremental releases bring in revenue faster.
+
+ref: https://www.techtarget.com/searchsoftwarequality/definition/Scrum 
