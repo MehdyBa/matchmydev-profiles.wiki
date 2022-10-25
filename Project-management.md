@@ -8,5 +8,6 @@ Product owner: This person serves as the liaison between the development team an
 Scrum Master: This person is referred as the project facilitator. They ensure the best scrum practices are followed. They must be good leaders and project managers, skilled at collaboration, conflict resolution and process improvement.
 
 Development team: Members of the Scrum development team work together to create and test incremental releases of the final product. Developers must know Scrum and Agile development practices.
+![scrum_framework-f](https://user-images.githubusercontent.com/96023986/197795888-e45e77cf-305c-4626-b63d-11414bfbea36.png)
 
 # Why using Scrum ?
