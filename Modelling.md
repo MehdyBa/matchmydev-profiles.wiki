@@ -14,3 +14,12 @@ A wireframe is a diagram or a set of diagrams that consists of simple lines and 
 
 ## Step 3 : HTML Integration 
 ## Step 4 : Prototype 
+
+## Mockups
+![Zoning mobile   desk](https://user-images.githubusercontent.com/24731070/198033620-191ef33a-b76e-4781-a5fb-a0c12ce76b71.jpg)
+
+![wireframe desk](https://user-images.githubusercontent.com/24731070/198033655-7096725c-6676-44cc-b522-1db51504342a.jpg)
+
+![wireframe mobile](https://user-images.githubusercontent.com/24731070/198033670-41f4f6c6-8933-4391-b6b9-fa101b17f4a2.jpg)
+
+
