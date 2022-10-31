@@ -38,3 +38,10 @@ Software development Scrum roles include the following:
 * Higher return on investment (ROI). Scrum's combined benefits lead to a higher return on investment. Constant feedback leads to less costly mistakes late in the process and a better product with fewer defects. Decreased time to market and incremental releases bring in revenue faster.
 
 ref: https://www.techtarget.com/searchsoftwarequality/definition/Scrum 
+
+## Collaborative Tools
+
+**Git** is a version control system that lets you manage and keep track of your source code history. **GitHub** is a decentralised cloud-based hosting service that lets you manage Git repositories.
+
+GitHub also provide other features that we chose to use like the "wiki section" (for the app documentation), and the "board" feature to 
+
