@@ -7,9 +7,15 @@ For our project we'll be using :
 
 * HTML
 * CSS
-* Bootstraps
+* Bootstraps 5.2
+* JavaScript
 
 ## Why bootstrap ?
 
 Bootstrap a CSS framework easy to use, fast and fully responsive ! 
+
+## Why JavaScript? 
+
+
+
 
