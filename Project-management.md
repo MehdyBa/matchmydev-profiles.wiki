@@ -43,6 +43,6 @@ ref: https://www.techtarget.com/searchsoftwarequality/definition/Scrum
 
 **Git** is a version control system that lets you manage and keep track of your source code history. **GitHub** is a decentralised cloud-based hosting service that lets you manage Git repositories.
 
-GitHub also provide other features that we chose to use like the "wiki section" (for the app documentation), and the "board" feature to
+**GitHub** also provide other features that we chose to use like the "**wiki section**" (for the app documentation), and the "**board**" feature to
 to keep track and organise task within the team.
 
