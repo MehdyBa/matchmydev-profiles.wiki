@@ -30,7 +30,18 @@ JavaScript is a scripting language that’s inserted directly in the HTML of a p
 
 * validating input from forms etc. to the web.
 
-## MPA - SPA description, how we use them on the project, advantages etc 
+
+## What is MPA ?
+
+![mpa-spa](https://user-images.githubusercontent.com/96023986/199961756-562aa19c-3e68-4a79-ba2b-340f2a9201a5.png)
+
+## What is SPA ? (Single-page application) description, how we use them on the project, advantages etc 
+
+An SPA (Single-page application) is a web app implementation that loads only a single web document, and then updates the body content of that single document via JavaScript APIs such as XMLHttpRequest and Fetch when different content is to be shown.
+
+This therefore allows users to use websites without loading whole new pages from the server, which can result in performance gains and a more dynamic experience, with some tradeoff disadvantages such as SEO, more effort required to maintain state, implement navigation, and do meaningful performance monitoring. 
+
+The profile page of our application will be an SPA, however matchmydev will be a MPA for practical reasons. 
 
 
 
