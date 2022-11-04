@@ -76,6 +76,23 @@ For our project's inputs we agreed on this order :
 
 <img width="572" alt="Screenshot 2022-11-04 at 12 52 01" src="https://user-images.githubusercontent.com/24731070/199966451-2918f1a9-91e8-4c8e-9ab5-59694b115fd7.png">
 
+## Error management
+
+Management of the different kinds of errors that can appear from the client or the server side. 
+
+Each error will be displayed as a component according to the http status code sent by the server. 
+
+**Unauthorized**
+401 response status code indicates that the client request has not been completed because it lacks valid authentication credentials for the requested resource. 
+
+**Forbidden**
+403 response status code indicates that the server understands the request but refuses to authorize it. This status is similar to[ 401](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401), but for the 403 Forbidden status code, re-authenticating makes no difference. The access is permanently forbidden and tied to the application logic, such as insufficient rights to a resource.
+
+**Not Found**
+404 response status code indicates that the server cannot find the requested resource. A 404 status code only indicates that the resource is missing: not whether the absence is temporary or permanent. 
+
+**Internal Server **
+500 server error response code indicates that the server encountered an unexpected condition that prevented it from fulfilling the request.
 
 
 
