@@ -58,6 +58,7 @@ Naming conventions make programs more understandable by making them easier to re
 For example one best practice is to Keep file names short but meaningful. 
 
 An other example (more specific ) would be to always keep the same order for the inputs attributes fields
+
 For our project's inputs we agreed on this order : 
 
 <img width="572" alt="Screenshot 2022-11-04 at 12 52 01" src="https://user-images.githubusercontent.com/24731070/199966451-2918f1a9-91e8-4c8e-9ab5-59694b115fd7.png">
