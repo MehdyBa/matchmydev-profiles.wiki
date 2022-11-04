@@ -86,7 +86,7 @@ Each error will be displayed as a component according to the http status code se
 401 response status code indicates that the client request has not been completed because it lacks valid authentication credentials for the requested resource. 
 
 ### Forbidden
-403 response status code indicates that the server understands the request but refuses to authorize it. This status is similar to[ 401](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401), but for the 403 Forbidden status code, re-authenticating makes no difference. The access is permanently forbidden and tied to the application logic, such as insufficient rights to a resource.
+403 response status code indicates that the server understands the request but refuses to authorize it. This status is similar to 401, but for the 403 Forbidden status code, re-authenticating makes no difference. The access is permanently forbidden and tied to the application logic, such as insufficient rights to a resource.
 
 ### Not Found
 404 response status code indicates that the server cannot find the requested resource. A 404 status code only indicates that the resource is missing: not whether the absence is temporary or permanent. 
