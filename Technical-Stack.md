@@ -59,7 +59,7 @@ Such solutions are bigger than single-page applications. These apps have many le
 
 ## What is SPA ?  
 
-An SPA (Single-page application) is a web app implementation that loads only a single web document, and then updates the body content of that single document via JavaScript APIs such as XMLHttpRequest and Fetch when different content is to be shown.
+A SPA (Single-page application) is a web app implementation that loads only a single web document, and then updates the body content of that single document via JavaScript APIs such as XMLHttpRequest and Fetch when different content is to be shown.
 
 This therefore allows users to use websites without loading whole new pages from the server, which can result in performance gains and a more dynamic experience, with some tradeoff disadvantages such as SEO, more effort required to maintain state, implement navigation, and do meaningful performance monitoring. 
 
@@ -81,4 +81,4 @@ It is very tricky and not an easy task to make SEO optimization of a Single-Page
 
 ## MPA or SPA on matchmydev ? 
 
-The profile page of our application will be an SPA, however matchmydev will be a MPA. 
+The profile page of our application will be a SPA, however matchmydev will be a MPA. 
