@@ -41,21 +41,21 @@ Such solutions are bigger than single-page applications. These apps have many le
 
 ## Pros of the Multiple-Page Application:
 
-# It’s the perfect approach for users who need a visual map of where to go in the application. Solid, few level menu navigation is an essential part of traditional Multi-Page Application.
+* It’s the perfect approach for users who need a visual map of where to go in the application. Solid, few level menu navigation is an essential part of traditional Multi-Page Application.
 
-# Very good and easy for proper SEO management. It gives better chances to rank for different keywords since an application can be optimized for one keyword per page.
+*  Very good and easy for proper SEO management. It gives better chances to rank for different keywords since an application can be optimized for one keyword per page.
 
 ## Cons of the Multiple-Page Application:
 
-# Tedious development process because of tight coupling between the front end and the back end parts.
+* Tedious development process because of tight coupling between the front end and the back end parts.
 
-# Performance speed decreases.
+*  Performance speed decreases.
 
-# Loading time increases.
+*  Loading time increases.
 
-# Mobile development is not easy because you cannot use the same back end code.
+*  Mobile development is not easy because you cannot use the same back end code.
 
-# Maintaining security may become a challenge, as developers have to secure each separate page.
+*  Maintaining security may become a challenge, as developers have to secure each separate page.
 
 ## What is SPA ? (Single-page application) description, how we use them on the project, advantages etc. 
 
@@ -67,9 +67,9 @@ This therefore allows users to use websites without loading whole new pages from
 
 #SPA is fast, as most resources (HTML+CSS+Scripts) are only loaded once throughout the lifespan of application. Only data is transmitted back and forth.
 
-# The development is simplified and streamlined. There is no need to write code to render pages on the server.
+*  The development is simplified and streamlined. There is no need to write code to render pages on the server.
 
-# SPA can cache any local storage effectively. An application sends only one request, store all data, then it can use this data and works even offline.
+*  SPA can cache any local storage effectively. An application sends only one request, store all data, then it can use this data and works even offline.
 
 # SPAs are easy to debug with Chrome, as you can monitor network operations, investigate page elements and data associated with it.
 
