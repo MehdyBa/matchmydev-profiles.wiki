@@ -41,7 +41,10 @@ An SPA (Single-page application) is a web app implementation that loads only a s
 
 This therefore allows users to use websites without loading whole new pages from the server, which can result in performance gains and a more dynamic experience, with some tradeoff disadvantages such as SEO, more effort required to maintain state, implement navigation, and do meaningful performance monitoring. 
 
-The profile page of our application will be an SPA, however matchmydev will be a MPA for practical reasons. 
+
+## MPA or SPA on matchmydev ? 
+
+The profile page of our application will be an SPA, however matchmydev will be a MPA. 
 
 
 
