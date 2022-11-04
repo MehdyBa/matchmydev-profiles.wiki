@@ -77,7 +77,11 @@ This therefore allows users to use websites without loading whole new pages from
 
 ## Cons of the Single-Page Application:
 
-It is very tricky and not an easy task to make SEO optimization of a Single-Page Application.
+* It is very tricky and not an easy task to make SEO optimization of a Single-Page Application.
+
+* Frontend and backend development are tightly coupled.
+
+* The development becomes quite complex. The developer needs to use frameworks for either client and server side. This results in the longer time of application development.
 
 ## MPA or SPA on matchmydev ? 
 
