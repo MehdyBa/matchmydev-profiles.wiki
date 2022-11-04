@@ -65,15 +65,15 @@ This therefore allows users to use websites without loading whole new pages from
 
 ## Pros of the Single-Page Application:
 
-#SPA is fast, as most resources (HTML+CSS+Scripts) are only loaded once throughout the lifespan of application. Only data is transmitted back and forth.
+* SPA is fast, as most resources (HTML+CSS+Scripts) are only loaded once throughout the lifespan of application. Only data is transmitted back and forth.
 
 *  The development is simplified and streamlined. There is no need to write code to render pages on the server.
 
 *  SPA can cache any local storage effectively. An application sends only one request, store all data, then it can use this data and works even offline.
 
-# SPAs are easy to debug with Chrome, as you can monitor network operations, investigate page elements and data associated with it.
+*  SPAs are easy to debug with Chrome, as you can monitor network operations, investigate page elements and data associated with it.
 
-# It’s easier to make a mobile application because the developer can reuse the same backend code for web application and native mobile application.
+*  It’s easier to make a mobile application because the developer can reuse the same backend code for web application and native mobile application.
 
 ## Cons of the Single-Page Application:
 
