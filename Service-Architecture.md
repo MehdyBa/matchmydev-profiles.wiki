@@ -1,6 +1,3 @@
-# Service Architecture
-
-
 Our service can be divided into 3 différents interconnected layers : 
 
 **1. View (graphical  interface)**
@@ -21,6 +18,51 @@ The role of this layer is to store and make the data accessible.
 
 
 ![BeFunky-photo](https://user-images.githubusercontent.com/24731070/197147238-8c6baac8-09cd-4374-985c-629207c650cc.jpg)
+
+
+# Front Architecture 
+
+## Tree Structure 
+
+The tree structure start with an "index.html" file who serve as the root element and used for the default page.
+
+
+Along with that file there is an "SRC" folder that contains other folders like **/components** **/resources**, and important files like "**init.js**", "**messages**" and "**router.js**".
+
+This tree structure is based on responsibility.
+
+## Components
+
+We use a SPA (single page application) approach, in that context the page is divided into components like **menu.js** **searchProfile.js** etc
+
+nb : each component is paired with his own css file, which help with code maintainability.
+
+## Router
+
+We use a Router **(router.js)** to setup the navigation among views of various components in the Application, it allows changing the browser URL, and keeps the UI in sync with the URL.
+
+## Externalization 
+
+In order to Render Data Dynamically, we keep the data separately in the **/resources** folder, (thus we can update the data easily).
+The **messages.js** module has the responsibility to fetch the data used by the components later on.
+
+## Initialization and module 
+
+A **module** is a component or part of a program that contains one or more routines it groups object definitions together that have a common business purpose or use. Generally speaking a module as to be exported in order to be imported by an other module or function.
+
+The **Init.js** file is used to initialize the application by importing and using other module like **router.js** (has the responsibility to import and render the components, based on URLs) and **messages.js** (has the responsibility to handle the data)
+
+## Naming convention
+
+Naming conventions make programs more understandable by making them easier to read and understand.
+For example one best practice is to Keep file names short but meaningful. 
+
+An other example (more specific ) would be to always keep the same order for the inputs attributes fields
+For our project's inputs we agreed on this order : 
+
+<img width="572" alt="Screenshot 2022-11-04 at 12 52 01" src="https://user-images.githubusercontent.com/24731070/199966451-2918f1a9-91e8-4c8e-9ab5-59694b115fd7.png">
+
+
 
 
 
