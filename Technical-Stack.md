@@ -16,7 +16,7 @@ Bootstrap a CSS framework easy to use, fast and fully responsive !
 
 ## Why JavaScript? 
 
-## MPA - SPA 
+## MPA - SPA description, how we use them on the project, advantages etc 
 
 
 
