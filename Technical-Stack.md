@@ -84,5 +84,5 @@ This therefore allows users to use websites without loading whole new pages from
 * The development becomes quite complex. The developer needs to use frameworks for either client and server side. This results in the longer time of application development.
 
 ## MPA or SPA on matchmydev ? 
-
-The profile page of our application will be a SPA, however matchmydev will be a MPA. 
+ 
+Since our application is divided into four single pages, we will have four SPA, however matchmydev will be a MPA/CSR. 
