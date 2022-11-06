@@ -21,7 +21,7 @@ The role of this layer is to store and make the data accessible.
 
 ## What is a REST API ?
 
-Application Programming Interface allows a client to connect to a server, or a server to an other server in order to retrieve informations or to execute a function. An API indicates to a system what the client is waiting for so that the system understand the request and be able to respond. 
+Application Programming Interface allows a client to connect to a server, or a server to an other server in order to retrieve informations or to execute a function. An API indicates to a system what the client is waiting for so that the system understands the request and be able to respond. 
 
 Representational State Transfer is an architecture style based on HTTP and allows two system to communicate with each others.
 It is based on the relationship client/server. 
