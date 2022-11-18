@@ -22,4 +22,7 @@ A wireframe is a diagram or a set of diagrams that consists of simple lines and 
 
 ![wireframe mobile](https://user-images.githubusercontent.com/24731070/198033670-41f4f6c6-8933-4391-b6b9-fa101b17f4a2.jpg)
 
+<img width="420" alt="Mockup-desktop" src="https://user-images.githubusercontent.com/96023986/202735846-087515fe-c095-4c2f-b80f-dc0f089c6bdf.png">
+
+![mock-up-edit-profile](https://user-images.githubusercontent.com/96023986/202735879-abeedb0e-d02e-4bcd-86ee-5079cc9e7019.png)
 
